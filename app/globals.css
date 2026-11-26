@@ -8099,3 +8099,37 @@ footer h2 {
 .linkedin-modal-panel iframe { width:100%; flex:1; min-height:0; border:0; }.linkedin-modal-panel > a { display:flex; gap:6px; align-items:center; padding:14px 18px; color:#174d80; }
 @media(min-width:801px){.motion-copy { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(240px,.6fr); align-items:end; gap:20px 8%; }.motion-copy .kicker { grid-column:1 / -1; }.motion-copy h2 { max-width:none; }.motion-copy > p:last-child { max-width:500px; justify-self:end; }}
 @media(max-width:600px){.linkedin-work-head { align-items:start; }.linkedin-thumb { flex-basis: min(78vw,310px); }.linkedin-thumb img { height:280px; }}
+
+/* Wedding invitations */
+.wedding-section { background: #f5e9df; color: #132845; padding: clamp(64px, 7vw, 110px) clamp(20px, 4vw, 72px); overflow: hidden; }
+.wedding-heading { display: flex; justify-content: space-between; align-items: end; gap: 36px; margin-bottom: 70px; }
+.wedding-heading h2 { margin: 22px 0 0; font-size: clamp(3.2rem, 6.4vw, 7rem); letter-spacing: -.06em; line-height: .95; }
+.wedding-heading > p { max-width: 360px; margin: 0; font-size: 1rem; line-height: 1.6; opacity: .7; }
+.wedding-row + .wedding-row { margin-top: 68px; }
+.wedding-row-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 22px; }
+.wedding-row-head h3 { font-size: clamp(1.8rem, 2.8vw, 3rem); letter-spacing: -.045em; margin: 0 0 6px; }
+.wedding-row-head p { margin: 0; opacity: .65; font-size: .9rem; }
+.wedding-controls { display: flex; gap: 8px; }
+.wedding-controls button { width: 44px; height: 44px; border: 1px solid #132845; color: #132845; background: transparent; border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
+.wedding-controls button:hover, .wedding-controls button:focus-visible { background: #132845; color: #fff; }
+.wedding-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 24%); gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; scrollbar-width: thin; }
+.wedding-card { min-width: 0; border: 0; padding: 0; background: #fff9f3; color: #132845; text-align: left; cursor: pointer; scroll-snap-align: start; }
+.wedding-image { display: block; position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #e5d5c7; }
+.wedding-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s ease; }
+.wedding-card:hover img, .wedding-card:focus-visible img { transform: scale(1.035); }
+.wedding-kind { position: absolute; top: 14px; left: 14px; display: flex; align-items: center; gap: 6px; padding: 8px 11px; border-radius: 30px; background: #fffaf4; font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; }
+.wedding-open { position: absolute; right: 14px; bottom: 14px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: #dcff36; color: #132845; }
+.wedding-caption { display: grid; gap: 8px; padding: 18px; }
+.wedding-caption small { font-size: .6rem; letter-spacing: .12em; opacity: .6; }
+.wedding-caption strong { font-size: 1.1rem; letter-spacing: -.025em; }
+.wedding-caption em { display: flex; align-items: center; gap: 3px; font-size: .73rem; font-style: normal; opacity: .7; }
+.wedding-modal-panel { width: min(1150px, 95vw); height: min(900px, 90dvh); display: grid; grid-template-rows: auto minmax(0, 1fr); border-radius: 14px; overflow: hidden; background: #f5e9df; color: #132845; }
+.wedding-modal-head { padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.wedding-modal-head > div:first-child { display: grid; gap: 5px; }
+.wedding-modal-head small { font-size: .63rem; letter-spacing: .12em; opacity: .6; }
+.wedding-modal-head strong { font-size: 1.2rem; }
+.wedding-modal-head > div:last-child { display: flex; align-items: center; gap: 12px; }
+.wedding-modal-head a { display: flex; gap: 4px; align-items: center; font-size: .75rem; white-space: nowrap; }
+.wedding-modal-head button { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 0; background: #132845; color: white; cursor: pointer; }
+.wedding-modal-panel iframe { border: 0; width: 100%; height: 100%; background: #252b31; }
+@media (max-width: 700px) { .wedding-heading { display: block; margin-bottom: 46px; } .wedding-heading > p { margin-top: 20px; } .wedding-rail { grid-auto-columns: 72%; gap: 12px; } .wedding-row + .wedding-row { margin-top: 48px; } .wedding-modal { padding: 10px; } .wedding-modal-panel { width: 100%; height: 88dvh; } .wedding-modal-head { padding: 12px; } .wedding-modal-head a { font-size: .65rem; } }

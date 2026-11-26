@@ -34,6 +34,7 @@ const destinations = [
   { id: "podcasts", label: "Podcasts", icon: Headphones },
   { id: "youtube-shorts", label: "YouTube Shorts", icon: MonitorSmartphone },
   { id: "performance-ads", label: "Performance ads", icon: Megaphone },
+  { id: "wedding-cards", label: "Wedding invitations", icon: BookOpenText },
   { id: "brochures", label: "Brochures", icon: BookOpenText },
   { id: "identity", label: "Brand identity", icon: Palette },
   { id: "outdoor", label: "Outdoor branding", icon: GalleryHorizontalEnd },

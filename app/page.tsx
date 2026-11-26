@@ -1,3 +1,4 @@
+import { WeddingShowcase } from "./WeddingShowcase";
 import { LinkedInShowcase } from "./LinkedInShowcase";
 import { ReelShowcase } from "./ReelShowcase";
 import { DesignCollections } from "./DesignCollections";
@@ -377,6 +378,7 @@ export default function Home() {
             <strong>Packaging Design</strong>
             <ArrowDown />
           </a>
+          <a href="#wedding-cards"><span>12</span><BookOpenText className="category-icon" /><strong>Wedding Invitations</strong><ArrowDown /></a>
           <a href="#brochures">
             <span>06</span><BookOpenText className="category-icon" />
             <strong>Brochures</strong>
@@ -503,6 +505,8 @@ export default function Home() {
       <USLPackagingShowcase />
 
       <DesignCollections include={["brochures", "identity", "outdoor"]} />
+
+      <WeddingShowcase />
 
       <section className="work-section" id="work" data-reveal>
         <div className="section-heading">
