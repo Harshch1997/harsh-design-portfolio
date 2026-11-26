@@ -29,6 +29,7 @@ const liveSites: LiveSite[] = [
   { kind: "live", title: "Astira Capital · Cortex", image: "/site-previews/astira-cortex.jpg", url: "https://astira-cinematic-capital.harshchhabra3330.chatgpt.site/#cortex", type: "Finance · Website", note: "Explore the Cortex experience." },
   { kind: "live", title: "Astira Capital · Who We Are", image: "/site-previews/astira-about.jpg", url: "https://astira-cinematic-capital.harshchhabra3330.chatgpt.site/site?font=1#who-we-are", type: "Finance · Website", note: "Explore the company experience." },
   { kind: "live", title: "Mom’s Belief", image: "/site-previews/moms-belief.jpg", url: "https://www.momsbelief.com/", type: "Healthcare · Website", note: "Explore the live website." },
+  { kind: "live", title: "AstroShaqti", image: "/site-previews/astroshaqti.png", url: "https://www.astroshaqti.com/", type: "Astrology · Website", note: "Explore the live AstroShaqti experience." },
   { kind: "live", title: "Neocrest", url: "https://neocrest.in/", image: "/site-previews/neocrest.png", type: "Corporate Website", note: "A polished business experience with a clear service journey." },
   { kind: "live", title: "Home4Us", url: "https://home4us.in/", image: "/site-previews/home4us.png", type: "Real Estate Platform", note: "Property discovery designed for confidence and fast decisions." },
   { kind: "live", title: "Car Bike World", url: "https://carbikeworld.com/", image: "/site-previews/carbikeworld.png", type: "Automotive Marketplace", note: "A content-rich automotive platform with practical browsing paths." },
